@@ -1,0 +1,96 @@
+# =============================================================================
+# Terra Analytics V2 — .gitignore
+# =============================================================================
+
+# ── Python & Virtual Environments ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ── Testing & Code Quality ──────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ── Node & Frontend (React / Vite) ─────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+
+# ── Environment & Secrets ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ── Agent & Local Cache ──────────────────────────────────────────────────────
+.agents/
+
+# ── Data, Storage & Generated Outputs ───────────────────────────────────────
+/data/
+/output/
+/storage/
+/files/
+/sample_input/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Heavy Geospatial Datasets & Binary Artifacts ─────────────────────────────
+# Ignore large raster, elevation, point cloud, vector and report binaries
+*.tif
+*.tiff
+*.tfw
+*.ovr
+*.aux.xml
+*.ecw
+*.las
+*.laz
+*.dwg
+*.dxf
+*.gpkg
+*.geotiff
+*.prj
+miscellaneous/*.pdf
+miscellaneous/*.jpg
+miscellaneous/*.tif*
+miscellaneous/*.aux.xml
+miscellaneous/*.md
+miscellaneous/
+
+tests/
+# ── IDE & OS Metadata ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

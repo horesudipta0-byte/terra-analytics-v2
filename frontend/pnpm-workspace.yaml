@@ -1,0 +1,9 @@
+# Package manager policy for the Terra Analytics frontend.
+# Allows Vite's required esbuild binary installation while keeping unrelated package scripts disabled.
+onlyBuiltDependencies:
+  - esbuild
+ignoredBuiltDependencies:
+  - protobufjs
+allowBuilds:
+  esbuild: true
+  protobufjs: false

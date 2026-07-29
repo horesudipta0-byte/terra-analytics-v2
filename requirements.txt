@@ -1,0 +1,28 @@
+# =============================================================================
+# requirements.txt — Terra Analytics V2 backend
+# =============================================================================
+# The geo-env conda environment provides GDAL, PDAL, rasterio, ezdxf, shapely.
+# This file lists the additional pip-installable dependencies.
+# =============================================================================
+
+# ── Web Framework ────────────────────────────────────────────────────────
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# ── Configuration ────────────────────────────────────────────────────────
+pydantic>=2.8.0
+pydantic-settings>=2.4.0
+
+# ── Map Composition ──────────────────────────────────────────────────────
+matplotlib>=3.8.0
+
+# ── Vision Feature Extraction ────────────────────────────────────────────
+httpx>=0.27.0                   # llama.cpp API calls
+google-genai>=2.0.0             # Gemini API (optional cloud provider)
+scikit-learn>=1.4.0             # K-means color segmentation
+scipy>=1.12.0                   # Spatial algorithms
+Pillow>=10.0.0                  # Image tiling / JPEG encoding
+
+# ── Geospatial (pip supplements to conda) ────────────────────────────────
+shapely>=2.0.0
